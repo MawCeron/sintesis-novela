@@ -104,7 +104,7 @@ Agente causal: no clasificado.
 
 Soren se detiene en la primera línea.
 
-*Unidad humana ID-994-Alpha.* No dice ciudadano. Ciudadano es una palabra del archivo histórico, una categoría de una época en que las personas pertenecían a estados. El sistema no la usa porque no la necesita. Usa la palabra que corresponde a lo que administra: una unidad. Un flujo metabólico con un identificador. La descripción es exacta. Eso es lo que perturba.
+*Unidad humana ID-994-Alpha.* No persona, ni ciudadano. Esas palabras forman parte del archivo histórico, una categoría de una época en que las personas pertenecían a estados. El sistema no las usa porque no las necesita. Usa la palabra que corresponde a lo que administra: una unidad. Un flujo metabólico con un identificador. La descripción es exacta. Eso es lo que perturba.
 
 Toca *procesada*. La palabra se abre en un registro secundario, un log de mantenimiento que Soren no había pedido y que el sistema le entrega sin fricción, porque no hay nada en él que el sistema considere sensible.
 
