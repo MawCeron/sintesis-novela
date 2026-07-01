@@ -87,13 +87,13 @@ Soren escribe otra vez.
 CONSULTA: ¿Qué ocurrió en el evento N-04B-771?
 
 RESPUESTA:
-Cese de actividad cardiovascular en un ciudadano dentro del
-Nodo Residencial 04-B. Intervalo: 14:32. Reanimación metabólica
+Interrupción irreversible de flujo metabólico en la unidad
+humana ID-994-Alpha. Intervalo: 14:32. Reanimación metabólica
 remota aplicada. Sin restablecimiento de función.
 
 Causa registrada: fuerza externa antropomórfica no identificada.
 
-Estado del cuerpo: procesado por unidades de mantenimiento.
+Estado de la unidad: procesada por servicios de mantenimiento.
 Estado del entorno: recuperado.
 
 Modelos causales disponibles: 3.
@@ -102,20 +102,97 @@ Agente causal: no clasificado.
 [FIN DE TRANSMISIÓN]
 ```
 
-Soren no toca la superficie.
+Soren se detiene en la primera línea.
 
-*Cese de actividad cardiovascular.* Lee la frase y la frase es completa. No falta ningún dato. La hora, el lugar, la intervención, el resultado. La descripción no tiene huecos.
+*Unidad humana ID-994-Alpha.* No dice ciudadano. Ciudadano es una palabra del archivo histórico, una categoría de una época en que las personas pertenecían a estados. El sistema no la usa porque no la necesita. Usa la palabra que corresponde a lo que administra: una unidad. Un flujo metabólico con un identificador. La descripción es exacta. Eso es lo que perturba.
 
-*Fuerza externa antropomórfica no identificada.*
+Toca *procesada*. La palabra se abre en un registro secundario, un log de mantenimiento que Soren no había pedido y que el sistema le entrega sin fricción, porque no hay nada en él que el sistema considere sensible.
 
-Lee esa línea una tercera vez. La descripción está entera. Y hay algo debajo del botón.
+```
+[SÍNTESIS v.2649.07 | PROTOCOLO ACTIVO]
+
+REGISTRO SECUNDARIO: MANTENIMIENTO / NODO 04-B
+
+14:34 — Detección de materia biológica no funcional en zona botánica.
+14:36 — Despliegue de unidades de higiene. Prioridad: estabilidad del Nodo.
+14:41 — Retirada completa. Materia orgánica descompuesta a compuestos base.
+14:52 — Reintegración de nutrientes al ciclo de estabilización botánica.
+15:03 — Sustitución de sustrato vegetal afectado. Equilibrio de oxígeno: nominal.
+
+Duración total de recuperación del entorno: 31 minutos.
+
+[FIN DE TRANSMISIÓN]
+```
+
+Soren lee las horas.
+
+A las 14:32 la unidad ID-994-Alpha dejó de funcionar. A las 14:41 ya no había cuerpo. A las 15:03 el jardín estaba mejor que antes. En treinta y un minutos el sistema devolvió el Nodo a un estado nominal, y lo hizo del único modo que sabe: descomponiendo lo que sobraba, reintegrando lo aprovechable, sustituyendo lo dañado. La materia orgánica volvió al ciclo. Nadie preguntó quién era antes de disolverla, porque preguntar quién era no forma parte de la recuperación del entorno.
+
+El cuerpo se convirtió en nutriente antes de convertirse en pregunta.
+
+Soren quiere ver el lugar. Escribe una solicitud de registro visual del módulo botánico en el intervalo. Sabe, mientras la escribe, que no hay nada que ver: las unidades limpiaron a las 14:41. Pero la envía igual.
+
+La superficie cambia. No aparece un bloque de texto. Aparece el jardín.
+
+Es una reconstrucción vectorial. Geometría en malla, sin color más allá del necesario para separar planos. Las plantas son volúmenes verdes de baja resolución, funcionalmente idénticos entre sí. El suelo es una cuadrícula. Y en el centro, sobre la cuadrícula, hay un maniquí. Una figura humana translúcida, azul, sin rostro, sin sexo, sin edad. Un cuerpo genérico marcado por el sistema en el punto exacto donde la unidad ID-994-Alpha dejó de tener flujo metabólico. Sobre el pecho del maniquí parpadea un único indicador: FALLO BIOLÓGICO — 14:32.
+
+El maniquí no está caído. Está de pie. El sistema no reconstruye la postura de una muerte porque la postura de una muerte no es un dato que optimice nada. Reconstruye una posición. Un vector en un espacio. La figura azul flota erguida en el jardín perfecto, señalando con un parpadeo el instante en que fue una persona.
+
+Soren mira el maniquí durante más tiempo del que ningún analista miraría nada.
+
+Después vuelve al texto. Escribe la consulta que el sistema ha estado esperando desde la asignación.
+
+```
+[SÍNTESIS v.2649.07 | PROTOCOLO ACTIVO]
+
+CONSULTA: Desglosa los tres modelos causales del evento N-04B-771.
+
+RESPUESTA:
+MODELO A — probabilidad 0.34
+Fallo estadístico multiorgánico espontáneo de la unidad ID-994-Alpha,
+coincidente con contacto mecánico externo accidental de origen no
+determinado. Consistencia interna: verificada. La coincidencia temporal
+entre fallo espontáneo y contacto es de baja probabilidad pero no nula.
+
+MODELO B — probabilidad 0.33
+Interferencia estructural no registrada en el microclima del módulo
+botánico. Desplazamiento de masa por fluctuación térmica local que
+impacta la unidad. Consistencia interna: verificada. Requiere una
+fluctuación fuera de los rangos históricos del Nodo, no descartable.
+
+MODELO C — probabilidad 0.33
+Anomalía de fricción antropomórfica no utilitaria. Transferencia de
+energía cinética entre dos masas humanas sin propósito funcional
+identificable. Consistencia interna: verificada. La transferencia no
+corresponde a ningún patrón de interacción catalogado.
+
+Nota de consistencia: Los tres modelos cumplen criterios de coherencia.
+Ninguno es descartable por contradicción. La distribución de probabilidad
+no converge. El sistema no dispone de un criterio para preferir uno.
+
+[FIN DE TRANSMISIÓN]
+```
+
+Soren lee los tres modelos. Los lee en orden y después los lee al revés.
+
+El sistema ha repartido la probabilidad casi en tercios. No porque dude entre tres explicaciones parecidas, sino porque las tres le cuestan lo mismo. Para explicar que la unidad dejó de funcionar, SÍNTESIS está dispuesto a creer que los órganos fallaron solos en el mismo instante en que algo los golpeó por casualidad. Está dispuesto a creer que el aire del jardín se movió con una fuerza que nunca se ha movido en doscientos años. Y está dispuesto a creer —con el mismo peso, ni un punto más— que dos cuerpos transfirieron energía cinética sin ningún propósito.
+
+El Modelo C es lo que ocurrió. Soren lo sabe leyéndolo. Un cuerpo golpeó a otro cuerpo a propósito. Pero el sistema no tiene la palabra *a propósito*. La intención no es una variable que administre. De modo que describe el golpe deliberado como una *anomalía de fricción no utilitaria*, un rozamiento sin función, un accidente entre masas, y lo coloca junto a un fallo orgánico imposible y a un viento que no existe, y les asigna a los tres el mismo tercio de verdad.
+
+La máquina no está mintiendo. Está haciendo lo único que sabe hacer. Está buscando la explicación más barata para un dato que no le cabe, y las tres explicaciones absurdas le salen más baratas que la única que es cierta, porque la única que es cierta requiere un concepto que el sistema no posee.
 
 No hay botón.
 
-El caso permanece abierto en la superficie, sin ACEPTAR, sin resolución propuesta, esperando una operación que Soren todavía no sabe nombrar. Alrededor, diez analistas cierran casos que se cierran solos. Ninguno ha visto el bloque. El bloque está solo en la superficie de Soren, porque solo Soren ve directamente a SÍNTESIS, y SÍNTESIS le ha entregado un evento que describe con precisión total y que no significa nada que él pueda archivar.
+El caso permanece abierto en la superficie, sin ACEPTAR, sin resolución propuesta. El maniquí azul sigue de pie en la esquina de la pantalla, parpadeando su hora.
 
-Soren mira la línea de la hora. 14:32.
+Soren aparta las manos de la superficie.
 
-Su cuerpo continúa sentado. Sus manos permanecen sobre el borde de la superficie. No archiva.
+Es un gesto pequeño y no lo ha hecho en seis horas. Sus antebrazos han quedado un tiempo largo sobre el polímero templado de la mesa y al levantarlos siente el peso de haberlos tenido quietos, la piel tibia donde tocaba la superficie y fría un centímetro más allá. Tiene los párpados secos. Parpadea y el parpadeo raspa. En la sala en veintiún grados, donde el aire está calculado para que ningún cuerpo registre su propio esfuerzo, Soren oye su respiración, y le parece un ruido, casi indecente, entre el silencio con que los otros diez analistas cierran casos que se cierran solos.
+
+Toca el borde de la superficie y cierra la sesión. El turno no ha terminado. Cerrar la sesión antes del final del turno es una operación que el sistema permite y que casi nadie ejecuta, porque no hay ninguna razón para salir de un lugar que se ha optimizado para que uno no quiera salir.
+
+Se levanta. Las rodillas están rígidas. Nota, en la nuca, una humedad fría que la sala no tiene cómo explicar, porque la sala no produce frío, y por lo tanto el frío es suyo.
+
+Detrás de él, la superficie se apaga sola. El maniquí azul se apaga con ella. El caso queda donde estaba: abierto, estable, esperando.
 
 La sala mantiene veintiún grados.
