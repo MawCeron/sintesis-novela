@@ -1,0 +1,42 @@
+# Git ignore for SÍNTESIS project
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Node (si se usa para alguna utilidad)
+node_modules/
+package-lock.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Archivos temporales de escritura
+*.bak
+*.tmp
+*.draft
+
+# Archivos de sistema Mac
+.AppleDouble
+.LSOverride
+
+# Archivos privados o notas personales (opcional)
+/PRIVADO/
+/NOTAS-PERSONALES/
+*.private.md
+
+# Build artifacts
+/dist/
+/build/
