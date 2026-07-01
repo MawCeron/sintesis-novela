@@ -102,3 +102,4 @@ Año 2649. La humanidad vive bajo administración algorítmica continua. Una IA 
 **Última actualización:** Julio 2026
 
 *"Un sistema que describe correctamente el mundo, pero no puede preservar el significado humano al comprimirlo en forma operativa."*
+git 
