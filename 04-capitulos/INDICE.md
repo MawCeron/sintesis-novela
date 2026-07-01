@@ -6,7 +6,7 @@
 |---|---|---|---|
 | 1 | El Desajuste de Frecuencia | [ ] | `CAP-01.md` |
 | 2 | Criterios de Selección Ineficiente | [ ] | `CAP-02.md` |
-| 3 | La Semántica del Silencio | [ ] | `CAP-03.md` |
+| 3 | La Semántica del Silencio | [borrador] | `CAP-03.md` |
 | 4 | La Perspectiva del Vector | [ ] | `CAP-04.md` |
 
 ---
